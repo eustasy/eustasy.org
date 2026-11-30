@@ -4,7 +4,7 @@
     "title": "Feature request: Restricted auto-registration of torrents by trusted IP addresses",
     "repo": "Phoenix",
     "meta": "1 reply",
-    "time": "10h",
+    "time": "21h",
     "url": "https://github.com/eustasy/Phoenix/issues/96"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Feature: Trusted IPs can add torrents on announce to a closed tracker",
     "repo": "Phoenix",
     "meta": "1 reply",
-    "time": "10h",
+    "time": "21h",
     "url": "https://github.com/eustasy/Phoenix/pull/97"
   },
   {
@@ -36,7 +36,7 @@
     "title": "Bump the bun-patching group with 66 updates",
     "repo": "eustasy.org",
     "meta": "#22",
-    "time": "5d",
+    "time": "6d",
     "url": "https://github.com/eustasy/eustasy.org/pull/22"
   }
 ]
