@@ -4,7 +4,7 @@
     "title": "Feature request: Restricted auto-registration of torrents by trusted IP addresses",
     "repo": "Phoenix",
     "meta": "1 reply",
-    "time": "2h",
+    "time": "10h",
     "url": "https://github.com/eustasy/Phoenix/issues/96"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Feature: Trusted IPs can add torrents on announce to a closed tracker",
     "repo": "Phoenix",
     "meta": "1 reply",
-    "time": "2h",
+    "time": "10h",
     "url": "https://github.com/eustasy/Phoenix/pull/97"
   },
   {
@@ -20,7 +20,7 @@
     "title": "Upgrade: Bump pyyaml from 6.0.3 to 6.0.4 in /_generators in the pip-patching group",
     "repo": ".releases",
     "meta": "#19",
-    "time": "2d",
+    "time": "3d",
     "url": "https://github.com/eustasy/.releases/pull/19"
   },
   {
@@ -28,7 +28,7 @@
     "title": "Bump the npm-patching group with 14 updates",
     "repo": "apple-silicon",
     "meta": "#57",
-    "time": "2d",
+    "time": "3d",
     "url": "https://github.com/eustasy/apple-silicon/pull/57"
   },
   {
