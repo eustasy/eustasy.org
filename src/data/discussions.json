@@ -1,10 +1,18 @@
 [
   {
+    "type": "discussion",
+    "title": "Bump the bun-patching group with 14 updates",
+    "repo": "eustasy.org",
+    "meta": "1 reply",
+    "time": "20h",
+    "url": "https://github.com/eustasy/eustasy.org/pull/23"
+  },
+  {
     "type": "issue",
     "title": "Bump the npm-patching group in /server with 3 updates",
     "repo": "flame",
     "meta": "#21",
-    "time": "14h",
+    "time": "1d",
     "url": "https://github.com/eustasy-archive/flame/pull/21"
   },
   {
@@ -12,7 +20,7 @@
     "title": "Bump @babel/parser from 7.29.11 to 7.29.15",
     "repo": "puff-serverless",
     "meta": "#153",
-    "time": "19h",
+    "time": "1d",
     "url": "https://github.com/eustasy/puff-serverless/pull/153"
   },
   {
@@ -20,7 +28,7 @@
     "title": "Bump @babel/helper-string-parser from 7.29.11 to 7.29.15",
     "repo": "puff-serverless",
     "meta": "#152",
-    "time": "19h",
+    "time": "1d",
     "url": "https://github.com/eustasy/puff-serverless/pull/152"
   },
   {
@@ -28,15 +36,7 @@
     "title": "Bump @babel/types from 7.29.11 to 7.29.15",
     "repo": "puff-serverless",
     "meta": "#151",
-    "time": "19h",
+    "time": "1d",
     "url": "https://github.com/eustasy/puff-serverless/pull/151"
-  },
-  {
-    "type": "issue",
-    "title": "Bump the npm-patching group with 55 updates",
-    "repo": "puff-serverless",
-    "meta": "#150",
-    "time": "19h",
-    "url": "https://github.com/eustasy/puff-serverless/pull/150"
   }
 ]
