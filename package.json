@@ -15,6 +15,6 @@
   },
   "dependencies": {
     "astro": "^7.4.13",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.169.0"
   }
 }
