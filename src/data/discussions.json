@@ -1,10 +1,18 @@
 [
   {
+    "type": "issue",
+    "title": "Bump the npm-patching group with 10 updates",
+    "repo": "apple-silicon",
+    "meta": "#58",
+    "time": "12h",
+    "url": "https://github.com/eustasy/apple-silicon/pull/58"
+  },
+  {
     "type": "discussion",
     "title": "Bump the bun-patching group with 14 updates",
     "repo": "eustasy.org",
     "meta": "1 reply",
-    "time": "1d",
+    "time": "2d",
     "url": "https://github.com/eustasy/eustasy.org/pull/23"
   },
   {
@@ -12,7 +20,7 @@
     "title": "Bump the npm-patching group in /server with 3 updates",
     "repo": "flame",
     "meta": "#21",
-    "time": "2d",
+    "time": "3d",
     "url": "https://github.com/eustasy-archive/flame/pull/21"
   },
   {
@@ -20,7 +28,7 @@
     "title": "Bump @babel/parser from 7.29.11 to 7.29.15",
     "repo": "puff-serverless",
     "meta": "#153",
-    "time": "2d",
+    "time": "3d",
     "url": "https://github.com/eustasy/puff-serverless/pull/153"
   },
   {
@@ -28,15 +36,7 @@
     "title": "Bump @babel/helper-string-parser from 7.29.11 to 7.29.15",
     "repo": "puff-serverless",
     "meta": "#152",
-    "time": "2d",
+    "time": "3d",
     "url": "https://github.com/eustasy/puff-serverless/pull/152"
-  },
-  {
-    "type": "issue",
-    "title": "Bump @babel/types from 7.29.11 to 7.29.15",
-    "repo": "puff-serverless",
-    "meta": "#151",
-    "time": "2d",
-    "url": "https://github.com/eustasy/puff-serverless/pull/151"
   }
 ]
