@@ -4,7 +4,7 @@
     "title": "Bump the npm-patching group with 10 updates",
     "repo": "apple-silicon",
     "meta": "#58",
-    "time": "22h",
+    "time": "1d",
     "url": "https://github.com/eustasy/apple-silicon/pull/58"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Bump the bun-patching group with 14 updates",
     "repo": "eustasy.org",
     "meta": "1 reply",
-    "time": "2d",
+    "time": "3d",
     "url": "https://github.com/eustasy/eustasy.org/pull/23"
   },
   {
@@ -28,7 +28,7 @@
     "title": "Bump @babel/parser from 7.29.11 to 7.29.15",
     "repo": "puff-serverless",
     "meta": "#153",
-    "time": "3d",
+    "time": "4d",
     "url": "https://github.com/eustasy/puff-serverless/pull/153"
   },
   {
@@ -36,7 +36,7 @@
     "title": "Bump @babel/helper-string-parser from 7.29.11 to 7.29.15",
     "repo": "puff-serverless",
     "meta": "#152",
-    "time": "3d",
+    "time": "4d",
     "url": "https://github.com/eustasy/puff-serverless/pull/152"
   }
 ]
