@@ -1,6 +1,22 @@
 [
   {
     "type": "issue",
+    "title": "Improve ease of crawl, render server-side",
+    "repo": "apple-silicon",
+    "meta": "#60",
+    "time": "6h",
+    "url": "https://github.com/eustasy/apple-silicon/pull/60"
+  },
+  {
+    "type": "issue",
+    "title": "Maintenance 2026 11",
+    "repo": "apple-silicon",
+    "meta": "#59",
+    "time": "6h",
+    "url": "https://github.com/eustasy/apple-silicon/pull/59"
+  },
+  {
+    "type": "issue",
     "title": "Bump the npm-patching group with 10 updates",
     "repo": "apple-silicon",
     "meta": "#58",
@@ -20,23 +36,7 @@
     "title": "Bump the npm-patching group in /server with 3 updates",
     "repo": "flame",
     "meta": "#21",
-    "time": "3d",
+    "time": "4d",
     "url": "https://github.com/eustasy-archive/flame/pull/21"
-  },
-  {
-    "type": "issue",
-    "title": "Bump @babel/parser from 7.29.11 to 7.29.15",
-    "repo": "puff-serverless",
-    "meta": "#153",
-    "time": "4d",
-    "url": "https://github.com/eustasy/puff-serverless/pull/153"
-  },
-  {
-    "type": "issue",
-    "title": "Bump @babel/helper-string-parser from 7.29.11 to 7.29.15",
-    "repo": "puff-serverless",
-    "meta": "#152",
-    "time": "4d",
-    "url": "https://github.com/eustasy/puff-serverless/pull/152"
   }
 ]
