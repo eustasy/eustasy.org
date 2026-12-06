@@ -4,7 +4,7 @@
     "title": "Improve ease of crawl, render server-side",
     "repo": "apple-silicon",
     "meta": "#60",
-    "time": "14h",
+    "time": "20h",
     "url": "https://github.com/eustasy/apple-silicon/pull/60"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Maintenance 2026 11",
     "repo": "apple-silicon",
     "meta": "#59",
-    "time": "14h",
+    "time": "20h",
     "url": "https://github.com/eustasy/apple-silicon/pull/59"
   },
   {
@@ -20,7 +20,7 @@
     "title": "Bump the npm-patching group with 10 updates",
     "repo": "apple-silicon",
     "meta": "#58",
-    "time": "1d",
+    "time": "2d",
     "url": "https://github.com/eustasy/apple-silicon/pull/58"
   },
   {
@@ -28,7 +28,7 @@
     "title": "Bump the bun-patching group with 14 updates",
     "repo": "eustasy.org",
     "meta": "1 reply",
-    "time": "3d",
+    "time": "4d",
     "url": "https://github.com/eustasy/eustasy.org/pull/23"
   },
   {
