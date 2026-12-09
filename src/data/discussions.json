@@ -4,7 +4,7 @@
     "title": "Bump prettier from 3.10.1 to 3.10.2 in the npm-patching group",
     "repo": ".ui",
     "meta": "#16",
-    "time": "23h",
+    "time": "1d",
     "url": "https://github.com/eustasy/.ui/pull/16"
   },
   {
@@ -28,7 +28,7 @@
     "title": "Bump the npm-patching group with 10 updates",
     "repo": "apple-silicon",
     "meta": "#58",
-    "time": "4d",
+    "time": "5d",
     "url": "https://github.com/eustasy/apple-silicon/pull/58"
   },
   {
@@ -36,7 +36,7 @@
     "title": "Bump the bun-patching group with 14 updates",
     "repo": "eustasy.org",
     "meta": "1 reply",
-    "time": "6d",
+    "time": "1w",
     "url": "https://github.com/eustasy/eustasy.org/pull/23"
   }
 ]
