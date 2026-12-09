@@ -4,7 +4,7 @@
     "title": "Bump prettier from 3.10.1 to 3.10.2 in the npm-patching group",
     "repo": ".ui",
     "meta": "#16",
-    "time": "1d",
+    "time": "2d",
     "url": "https://github.com/eustasy/.ui/pull/16"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Improve ease of crawl, render server-side",
     "repo": "apple-silicon",
     "meta": "#60",
-    "time": "3d",
+    "time": "4d",
     "url": "https://github.com/eustasy/apple-silicon/pull/60"
   },
   {
@@ -20,7 +20,7 @@
     "title": "Maintenance 2026 11",
     "repo": "apple-silicon",
     "meta": "#59",
-    "time": "3d",
+    "time": "4d",
     "url": "https://github.com/eustasy/apple-silicon/pull/59"
   },
   {
