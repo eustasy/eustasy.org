@@ -4,7 +4,7 @@
     "title": "Bump js-yaml from 4.3.2 to 4.3.3",
     "repo": "apple-silicon",
     "meta": "#62",
-    "time": "10h",
+    "time": "1d",
     "url": "https://github.com/eustasy/apple-silicon/pull/62"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Bump the npm-patching group with 12 updates",
     "repo": "apple-silicon",
     "meta": "#61",
-    "time": "10h",
+    "time": "1d",
     "url": "https://github.com/eustasy/apple-silicon/pull/61"
   },
   {
@@ -20,7 +20,7 @@
     "title": "Bump prettier from 3.10.1 to 3.10.2 in the npm-patching group",
     "repo": ".ui",
     "meta": "#16",
-    "time": "3d",
+    "time": "4d",
     "url": "https://github.com/eustasy/.ui/pull/16"
   },
   {
@@ -28,7 +28,7 @@
     "title": "Improve ease of crawl, render server-side",
     "repo": "apple-silicon",
     "meta": "#60",
-    "time": "5d",
+    "time": "6d",
     "url": "https://github.com/eustasy/apple-silicon/pull/60"
   },
   {
@@ -36,7 +36,7 @@
     "title": "Maintenance 2026 11",
     "repo": "apple-silicon",
     "meta": "#59",
-    "time": "5d",
+    "time": "6d",
     "url": "https://github.com/eustasy/apple-silicon/pull/59"
   }
 ]
