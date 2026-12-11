@@ -1,10 +1,26 @@
 [
   {
     "type": "issue",
+    "title": "Bump js-yaml from 4.3.2 to 4.3.3",
+    "repo": "apple-silicon",
+    "meta": "#62",
+    "time": "10h",
+    "url": "https://github.com/eustasy/apple-silicon/pull/62"
+  },
+  {
+    "type": "issue",
+    "title": "Bump the npm-patching group with 12 updates",
+    "repo": "apple-silicon",
+    "meta": "#61",
+    "time": "10h",
+    "url": "https://github.com/eustasy/apple-silicon/pull/61"
+  },
+  {
+    "type": "issue",
     "title": "Bump prettier from 3.10.1 to 3.10.2 in the npm-patching group",
     "repo": ".ui",
     "meta": "#16",
-    "time": "2d",
+    "time": "3d",
     "url": "https://github.com/eustasy/.ui/pull/16"
   },
   {
@@ -22,21 +38,5 @@
     "meta": "#59",
     "time": "5d",
     "url": "https://github.com/eustasy/apple-silicon/pull/59"
-  },
-  {
-    "type": "issue",
-    "title": "Bump the npm-patching group with 10 updates",
-    "repo": "apple-silicon",
-    "meta": "#58",
-    "time": "6d",
-    "url": "https://github.com/eustasy/apple-silicon/pull/58"
-  },
-  {
-    "type": "discussion",
-    "title": "Bump the bun-patching group with 14 updates",
-    "repo": "eustasy.org",
-    "meta": "1 reply",
-    "time": "1w",
-    "url": "https://github.com/eustasy/eustasy.org/pull/23"
   }
 ]
