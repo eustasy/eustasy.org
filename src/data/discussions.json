@@ -28,7 +28,7 @@
     "title": "Improve ease of crawl, render server-side",
     "repo": "apple-silicon",
     "meta": "#60",
-    "time": "6d",
+    "time": "1w",
     "url": "https://github.com/eustasy/apple-silicon/pull/60"
   },
   {
@@ -36,7 +36,7 @@
     "title": "Maintenance 2026 11",
     "repo": "apple-silicon",
     "meta": "#59",
-    "time": "6d",
+    "time": "1w",
     "url": "https://github.com/eustasy/apple-silicon/pull/59"
   }
 ]
