@@ -4,7 +4,7 @@
     "title": "Bump js-yaml from 4.3.2 to 4.3.3",
     "repo": "apple-silicon",
     "meta": "#62",
-    "time": "4d",
+    "time": "5d",
     "url": "https://github.com/eustasy/apple-silicon/pull/62"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Bump the npm-patching group with 12 updates",
     "repo": "apple-silicon",
     "meta": "#61",
-    "time": "4d",
+    "time": "5d",
     "url": "https://github.com/eustasy/apple-silicon/pull/61"
   },
   {
