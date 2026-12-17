@@ -33,10 +33,10 @@
   },
   {
     "type": "issue",
-    "title": "Maintenance 2026 11",
-    "repo": "apple-silicon",
-    "meta": "#59",
+    "title": "Bump the npm-patching group in /server with 3 updates",
+    "repo": "flame",
+    "meta": "#21",
     "time": "2w",
-    "url": "https://github.com/eustasy/apple-silicon/pull/59"
+    "url": "https://github.com/eustasy-archive/flame/pull/21"
   }
 ]
