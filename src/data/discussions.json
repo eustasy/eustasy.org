@@ -4,7 +4,7 @@
     "title": "Bump linkify-it from 5.0.2 to 5.0.4",
     "repo": "apple-silicon",
     "meta": "#64",
-    "time": "2d",
+    "time": "3d",
     "url": "https://github.com/eustasy/apple-silicon/pull/64"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Bump the npm-patching group with 14 updates",
     "repo": "apple-silicon",
     "meta": "#63",
-    "time": "2d",
+    "time": "3d",
     "url": "https://github.com/eustasy/apple-silicon/pull/63"
   },
   {
@@ -22,14 +22,6 @@
     "meta": "#62",
     "time": "1w",
     "url": "https://github.com/eustasy/apple-silicon/pull/62"
-  },
-  {
-    "type": "issue",
-    "title": "Bump the npm-patching group with 12 updates",
-    "repo": "apple-silicon",
-    "meta": "#61",
-    "time": "1w",
-    "url": "https://github.com/eustasy/apple-silicon/pull/61"
   },
   {
     "type": "issue",
