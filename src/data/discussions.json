@@ -1,10 +1,26 @@
 [
   {
     "type": "issue",
+    "title": "Bump prettier from 3.10.2 to 3.10.3 in the npm-patching group",
+    "repo": ".ui",
+    "meta": "#17",
+    "time": "4h",
+    "url": "https://github.com/eustasy/.ui/pull/17"
+  },
+  {
+    "type": "issue",
+    "title": "Bump shivammathur/setup-php from 2.40.0 to 2.41.0 in /php/setup in the gha-patching group across 1 directory",
+    "repo": ".normal",
+    "meta": "#100",
+    "time": "5h",
+    "url": "https://github.com/eustasy/.normal/pull/100"
+  },
+  {
+    "type": "issue",
     "title": "Bump linkify-it from 5.0.2 to 5.0.4",
     "repo": "apple-silicon",
     "meta": "#64",
-    "time": "3d",
+    "time": "4d",
     "url": "https://github.com/eustasy/apple-silicon/pull/64"
   },
   {
@@ -12,16 +28,8 @@
     "title": "Bump the npm-patching group with 14 updates",
     "repo": "apple-silicon",
     "meta": "#63",
-    "time": "3d",
+    "time": "4d",
     "url": "https://github.com/eustasy/apple-silicon/pull/63"
-  },
-  {
-    "type": "issue",
-    "title": "Bump js-yaml from 4.3.2 to 4.3.3",
-    "repo": "apple-silicon",
-    "meta": "#62",
-    "time": "1w",
-    "url": "https://github.com/eustasy/apple-silicon/pull/62"
   },
   {
     "type": "issue",
