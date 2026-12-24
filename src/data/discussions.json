@@ -1,6 +1,14 @@
 [
   {
     "type": "issue",
+    "title": "Bump domutils and @11ty/eleventy",
+    "repo": "apple-silicon",
+    "meta": "#65",
+    "time": "4h",
+    "url": "https://github.com/eustasy/apple-silicon/pull/65"
+  },
+  {
+    "type": "issue",
     "title": "Bump prettier from 3.10.2 to 3.10.3 in the npm-patching group",
     "repo": ".ui",
     "meta": "#17",
@@ -30,13 +38,5 @@
     "meta": "#63",
     "time": "6d",
     "url": "https://github.com/eustasy/apple-silicon/pull/63"
-  },
-  {
-    "type": "issue",
-    "title": "Bump the npm-patching group in /server with 3 updates",
-    "repo": "flame",
-    "meta": "#21",
-    "time": "3w",
-    "url": "https://github.com/eustasy-archive/flame/pull/21"
   }
 ]
