@@ -4,7 +4,7 @@
     "title": "Bump markdown-it from 14.3.3 to 14.4.0",
     "repo": "apple-silicon",
     "meta": "#68",
-    "time": "3h",
+    "time": "10h",
     "url": "https://github.com/eustasy/apple-silicon/pull/68"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Bump linkify-it from 5.0.3 to 5.0.4",
     "repo": "apple-silicon",
     "meta": "#67",
-    "time": "3h",
+    "time": "10h",
     "url": "https://github.com/eustasy/apple-silicon/pull/67"
   },
   {
@@ -20,7 +20,7 @@
     "title": "Bump the npm-patching group with 12 updates",
     "repo": "apple-silicon",
     "meta": "#66",
-    "time": "3h",
+    "time": "10h",
     "url": "https://github.com/eustasy/apple-silicon/pull/66"
   },
   {
@@ -28,7 +28,7 @@
     "title": "Bump domutils and @11ty/eleventy",
     "repo": "apple-silicon",
     "meta": "#65",
-    "time": "10h",
+    "time": "17h",
     "url": "https://github.com/eustasy/apple-silicon/pull/65"
   },
   {
