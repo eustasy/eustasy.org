@@ -4,7 +4,7 @@
     "title": "Bump markdown-it from 14.3.3 to 14.4.0",
     "repo": "apple-silicon",
     "meta": "#68",
-    "time": "1d",
+    "time": "2d",
     "url": "https://github.com/eustasy/apple-silicon/pull/68"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Bump linkify-it from 5.0.3 to 5.0.4",
     "repo": "apple-silicon",
     "meta": "#67",
-    "time": "1d",
+    "time": "2d",
     "url": "https://github.com/eustasy/apple-silicon/pull/67"
   },
   {
@@ -20,7 +20,7 @@
     "title": "Bump the npm-patching group with 12 updates",
     "repo": "apple-silicon",
     "meta": "#66",
-    "time": "1d",
+    "time": "2d",
     "url": "https://github.com/eustasy/apple-silicon/pull/66"
   },
   {
@@ -36,7 +36,7 @@
     "title": "Bump prettier from 3.10.2 to 3.10.3 in the npm-patching group",
     "repo": ".ui",
     "meta": "#17",
-    "time": "4d",
+    "time": "5d",
     "url": "https://github.com/eustasy/.ui/pull/17"
   }
 ]
