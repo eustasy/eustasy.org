@@ -1,10 +1,18 @@
 [
   {
+    "type": "discussion",
+    "title": "Bump the bun-patching group with 74 updates",
+    "repo": "eustasy.org",
+    "meta": "1 reply",
+    "time": "6h",
+    "url": "https://github.com/eustasy/eustasy.org/pull/24"
+  },
+  {
     "type": "issue",
     "title": "Upgrade: Bump the pip-patching group in /_generators with 2 updates",
     "repo": ".releases",
     "meta": "#20",
-    "time": "9h",
+    "time": "16h",
     "url": "https://github.com/eustasy/.releases/pull/20"
   },
   {
@@ -12,7 +20,7 @@
     "title": "Update sentry/sentry requirement from ^4.31 to ^5.0",
     "repo": "Phoenix",
     "meta": "1 reply",
-    "time": "14h",
+    "time": "21h",
     "url": "https://github.com/eustasy/Phoenix/pull/101"
   },
   {
@@ -20,7 +28,7 @@
     "title": "Bump the npm-patching group in /server with 4 updates",
     "repo": "flame",
     "meta": "#22",
-    "time": "15h",
+    "time": "22h",
     "url": "https://github.com/eustasy-archive/flame/pull/22"
   },
   {
@@ -28,15 +36,7 @@
     "title": "Bump magic-string from 1.5.3 to 1.5.4 in the npm-patching group",
     "repo": "puff-serverless",
     "meta": "#166",
-    "time": "20h",
+    "time": "1d",
     "url": "https://github.com/eustasy/puff-serverless/pull/166"
-  },
-  {
-    "type": "issue",
-    "title": "Bump shivammathur/setup-php from 2.40.0 to 2.41.0 in the github-actions-patching group",
-    "repo": "Phoenix",
-    "meta": "#100",
-    "time": "22h",
-    "url": "https://github.com/eustasy/Phoenix/pull/100"
   }
 ]
